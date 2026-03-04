@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Mantrix
+Comment=Local LLM inference manager
+Exec=mantrix gui
+Icon=mantrix
+Terminal=false
+Type=Application
+Categories=Development;Utility;
+Keywords=AI;LLM;Local;Model;

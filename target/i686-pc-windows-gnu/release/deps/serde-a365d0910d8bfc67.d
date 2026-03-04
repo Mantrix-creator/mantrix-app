@@ -1,0 +1,14 @@
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/deps/serde-a365d0910d8bfc67.d: /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/serde-01519c4e00adc2da/out/private.rs
+
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/deps/libserde-a365d0910d8bfc67.rlib: /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/serde-01519c4e00adc2da/out/private.rs
+
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/deps/libserde-a365d0910d8bfc67.rmeta: /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/serde-01519c4e00adc2da/out/private.rs
+
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/serde-01519c4e00adc2da/out/private.rs:
+
+# env-dep:OUT_DIR=/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/serde-01519c4e00adc2da/out

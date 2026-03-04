@@ -1,0 +1,14 @@
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/deps/thiserror-47d56921e45ff4b7.d: /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/thiserror-f806067c8931c41e/out/private.rs
+
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/deps/libthiserror-47d56921e45ff4b7.rlib: /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/thiserror-f806067c8931c41e/out/private.rs
+
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/deps/libthiserror-47d56921e45ff4b7.rmeta: /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/thiserror-f806067c8931c41e/out/private.rs
+
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs:
+/home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs:
+/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/thiserror-f806067c8931c41e/out/private.rs:
+
+# env-dep:OUT_DIR=/home/shell/Labs/Antigravity/Mantrix/target/i686-pc-windows-gnu/release/build/thiserror-f806067c8931c41e/out

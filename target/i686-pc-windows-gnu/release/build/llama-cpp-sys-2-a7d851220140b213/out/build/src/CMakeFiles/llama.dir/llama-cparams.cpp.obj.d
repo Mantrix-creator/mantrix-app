@@ -1,0 +1,31 @@
+src/CMakeFiles/llama.dir/llama-cparams.cpp.obj: \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/src/llama-cparams.cpp \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/src/llama-cparams.h \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/src/../include/llama.h \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/ggml/src/../include/ggml.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/stdbool.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/stddef.h \
+ /usr/share/mingw-w64/include/stddef.h \
+ /usr/share/mingw-w64/include/crtdefs.h \
+ /usr/share/mingw-w64/include/corecrt.h \
+ /usr/share/mingw-w64/include/_mingw.h \
+ /usr/share/mingw-w64/include/_mingw_mac.h \
+ /usr/share/mingw-w64/include/_mingw_secapi.h \
+ /usr/share/mingw-w64/include/vadefs.h \
+ /usr/share/mingw-w64/include/sdks/_mingw_ddk.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/stdint.h \
+ /usr/share/mingw-w64/include/stdint.h \
+ /usr/share/mingw-w64/include/stdio.h \
+ /usr/share/mingw-w64/include/corecrt_stdio_config.h \
+ /usr/share/mingw-w64/include/_mingw_off_t.h \
+ /usr/share/mingw-w64/include/swprintf.inl \
+ /usr/share/mingw-w64/include/sec_api/stdio_s.h \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/ggml/src/../include/ggml-cpu.h \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/ggml/src/../include/ggml-backend.h \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/ggml/src/../include/ggml-alloc.h \
+ /home/shell/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/llama-cpp-sys-2-0.1.136/llama.cpp/ggml/src/../include/ggml-opt.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/c++/cstdint \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/c++/i686-w64-mingw32/bits/c++config.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/c++/i686-w64-mingw32/bits/os_defines.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/c++/i686-w64-mingw32/bits/cpu_defines.h \
+ /usr/lib/gcc/i686-w64-mingw32/15-win32/include/c++/pstl/pstl_config.h

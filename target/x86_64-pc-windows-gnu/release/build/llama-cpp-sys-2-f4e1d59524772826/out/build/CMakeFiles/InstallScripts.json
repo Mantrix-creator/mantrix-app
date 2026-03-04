@@ -1,0 +1,13 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/cmake_install.cmake",
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/ggml/cmake_install.cmake",
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/ggml/src/cmake_install.cmake",
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/ggml/src/ggml-cpu/cmake_install.cmake",
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/src/cmake_install.cmake",
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/common/cmake_install.cmake",
+		"/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/llama-cpp-sys-2-f4e1d59524772826/out/build/vendor/cpp-httplib/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

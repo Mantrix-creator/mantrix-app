@@ -1,0 +1,6 @@
+[2026-03-01T13:18:04Z INFO  mantrix] 🚀 Starting Mantrix Headless Service at 127.0.0.1:8080
+[2026-03-01T13:18:04Z INFO  tracing::span] init;
+[2026-03-01T13:18:04Z INFO  mantrix] 📦 Pre-loading AI model #1...
+[2026-03-01T13:18:04Z ERROR mantrix] ❌ Failed to pre-load model: ⚠️ Insufficient RAM to run this AI model. Available: 957 MB, Required: 1942 MB. Try a 'Small' model.
+[2026-03-01T13:18:04Z INFO  mantrix] 📡 API listening on http://127.0.0.1:8080
+[2026-03-01T13:18:04Z INFO  mantrix_core::service] 🚀 Mantrix API listening on http://127.0.0.1:8080

@@ -1,0 +1,3 @@
+package.metadata.winres does not exist
+cargo:rustc-link-search=native=/home/shell/Labs/Antigravity/Mantrix/target/x86_64-pc-windows-gnu/release/build/mantrix-5b1182737339f005/out
+cargo:rustc-link-lib=static=resource

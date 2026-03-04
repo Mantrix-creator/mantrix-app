@@ -1,0 +1,1 @@
+{"rustc":4758242423518056681,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[3163605341783942225,"build_script_build",false,12359988028682152634]],"local":[{"RerunIfChanged":{"output":"release/build/io-lifetimes-0a77e00f0c3f65d6/output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

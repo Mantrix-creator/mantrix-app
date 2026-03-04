@@ -1,0 +1,10 @@
+prefix=/home/shell/Labs/Antigravity/Mantrix/target/release/build/llama-cpp-sys-2-3092e185d2a4c5cc/out
+exec_prefix=/home/shell/Labs/Antigravity/Mantrix/target/release/build/llama-cpp-sys-2-3092e185d2a4c5cc/out
+libdir=/home/shell/Labs/Antigravity/Mantrix/target/release/build/llama-cpp-sys-2-3092e185d2a4c5cc/out/lib
+includedir=/home/shell/Labs/Antigravity/Mantrix/target/release/build/llama-cpp-sys-2-3092e185d2a4c5cc/out/include
+
+Name: llama
+Description: Port of Facebook's LLaMA model in C/C++
+Version: 0.0.0
+Libs: -L${libdir} -lggml -lggml-base -lllama
+Cflags: -I${includedir}

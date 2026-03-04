@@ -1,0 +1,71 @@
+[package]
+name = "mantrix"
+version = "0.1.0"
+edition = "2021"
+description = "A high-performance local LLM agent platform"
+license = "MIT"
+
+
+[dependencies]
+anyhow = "1.0.86"
+serde = { version = "1.0.204", features = ["derive"] }
+toml = "0.8.15"
+directories = "5.0.1"
+log = "0.4.22"
+env_logger = "0.11.3"
+rusqlite = { version = "0.31.0", features = ["bundled", "chrono"] }
+chrono = { version = "0.4.38", features = ["serde"] }
+sha2 = "0.10.8"
+hex = "0.4.3"
+tokio = { version = "1.38.0", features = ["full"] }
+reqwest = { version = "0.12.5", features = ["stream", "rustls-tls", "json"] }
+indicatif = "0.17.8"
+futures-util = "0.3.30"
+fs2 = "0.4.3"
+llama-cpp-2 = "0.1.66"
+sysinfo = "0.30.12"
+serde_json = "1.0.120"
+clap = { version = "4.5.9", features = ["derive", "env"] }
+eframe = { version = "0.27.2", features = [] }
+encoding_rs = "0.8.34"
+semver = "1.0.23"
+num_cpus = "1.16"
+egui_extras = { version = "0.27.2", features = ["image"] }
+image = "0.25.9"
+
+[package.metadata.deb]
+maintainer = "Mantrix Team <team@mantrix.ai>"
+copyright = "2026, Mantrix"
+license-file = []
+extended-description = "A high-performance local LLM agent platform with multi-distro Linux support."
+section = "utils"
+priority = "optional"
+assets = [
+    ["target/release/mantrix", "usr/local/bin/mantrix", "755"],
+    ["assets/mantrix.desktop", "usr/share/applications/mantrix.desktop", "644"],
+    ["assets/icon.png", "usr/share/pixmaps/mantrix.png", "644"],
+]
+
+[package.metadata.bundle]
+name = "Mantrix"
+identifier = "ai.mantrix.app"
+icon = ["assets/icon.png"]
+resources = ["assets/"]
+
+[lib]
+name = "mantrix_core"
+path = "core/src/lib.rs"
+
+[[bin]]
+name = "mantrix"
+path = "main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+opt-level = 3
+
+[build-dependencies]
+winres = "0.1.12"
